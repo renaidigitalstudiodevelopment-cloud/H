@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Tambahkan alamat sitemap.xml setelah domain resmi website ditetapkan.
