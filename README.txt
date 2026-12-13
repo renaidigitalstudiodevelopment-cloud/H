@@ -1,11 +1,11 @@
 RENAI DIGITAL STUDIO DEVELOPMENT
-Build 05.2 | Brand assets, animated hero, and detailed service packages
+Build 05.3 | Founder attribution, real client portfolio, and detailed service packages
 
 ISI WEBSITE
 - index.html      Beranda
-- about.html      Tentang dan hubungan dengan PT RENAI GVTL Indonesia
+- about.html      Tentang, founder, dan ekosistem RENAI
 - services.html   Delapan kategori layanan
-- portfolio.html  Portofolio/inisiatif dengan status transparan
+- portfolio.html  Proyek klien dan inisiatif R&D internal
 - pricing.html    Estimasi Rp1 juta–Rp15 juta
 - contact.html    Kontak dan formulir pembuka WhatsApp
 - assets/css/style.css
@@ -13,7 +13,7 @@ ISI WEBSITE
 - assets/images/
 
 HUBUNGAN ORGANISASI
-Website menjelaskan RENAI Digital Studio sebagai identitas layanan/kanal pengerjaan proyek dalam ekosistem PT RENAI GVTL Indonesia, bukan badan hukum terpisah atau anak perusahaan yang diklaim secara legal.
+RENAI didirikan dan dikembangkan oleh Redian. RENAI Digital Studio merupakan identitas layanan dan kanal pengerjaan proyek dalam ekosistem RENAI. PT RENAI GVTL Indonesia disebut sebagai identitas perusahaan. Tidak ada atribusi pendirian atau kepemimpinan RENAI kepada pihak lain.
 
 SEO YANG SUDAH DISIAPKAN
 - Title dan meta description unik pada setiap halaman.
@@ -37,12 +37,12 @@ PENTING SEBELUM DEPLOY
 CATATAN TEKNIS
 - Form kontak saat ini membuka WhatsApp dengan pesan yang sudah disusun. Belum ada backend dan data tidak disimpan oleh website.
 - Harga adalah estimasi, bukan penawaran final.
-- Halaman portofolio publik sengaja kosong karena belum ada proyek nyata yang siap dipublikasikan.
+- Portofolio memuat proyek sistem manajemen dan keuangan counter ponsel. Identitas klien tidak dipublikasikan.
+- RENAI AI Companion Visionary ditampilkan terpisah sebagai inisiatif R&D internal, bukan proyek klien.
 - Harga dipisahkan per layanan dengan deliverables dan pengecualian tiap paket ditulis di pricing.html.
 - Logo dan gambar hero berasal dari aset visual yang diberikan pengguna.
 - Animasi hero memakai CSS dan menghormati prefers-reduced-motion.
-- Situs perusahaan resmi yang ditautkan: https://pttransfanygarudac-boop.github.io/PT-RENAI-GVTLINDONESIA/
-- Kontak yang dipasang: +62 813-8586-9321 dan renaigvtl@gmail.com
+- - Kontak yang dipasang: +62 895-0328-3091 dan renaidigitalstudiodevelopmentit@gmail.com
 - Untuk hosting statis, unggah seluruh isi folder ini ke root hosting.
 
 PAKET HARGA BUILD 05.2
@@ -56,3 +56,6 @@ PAKET HARGA BUILD 05.2
 - Sistem Informasi/Platform Kustom: mulai Rp7.500.000
 
 Harga merupakan estimasi paket awal yang ditentukan untuk positioning dan operasional awal studio, bukan hasil survei tarif pasar. Cakupan, hasil pekerjaan, dan pengecualian dijabarkan pada halaman harga.
+
+Alamat RENAI Digital Studio: Blok Langgeng, Desa Wana Hayu, Kecamatan Maja, Kabupaten Majalengka, Jawa Barat, Indonesia
+Google Maps: https://maps.app.goo.gl/P93ixjzjHNbdhHLE9
