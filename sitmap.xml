@@ -31,4 +31,46 @@
         <priority>0.8</priority>
     </url>
 
+    <url>
+        <loc>https://renaidigitalstudiodevelopment-cloud.github.io/H/proyek-renai-router.html</loc>
+        <lastmod>2026-12-29</lastmod>
+        <priority>0.6</priority>
+    </url>
+
+    <url>
+        <loc>https://renaidigitalstudiodevelopment-cloud.github.io/H/proyek-ai-companion.html</loc>
+        <lastmod>2026-12-29</lastmod>
+        <priority>0.6</priority>
+    </url>
+
+    <url>
+        <loc>https://renaidigitalstudiodevelopment-cloud.github.io/H/layanan-website.html</loc>
+        <lastmod>2026-12-29</lastmod>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://renaidigitalstudiodevelopment-cloud.github.io/H/layanan-aplikasi.html</loc>
+        <lastmod>2026-12-29</lastmod>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://renaidigitalstudiodevelopment-cloud.github.io/H/layanan-kasir.html</loc>
+        <lastmod>2026-12-29</lastmod>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://renaidigitalstudiodevelopment-cloud.github.io/H/layanan-sekolah.html</loc>
+        <lastmod>2026-12-29</lastmod>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://renaidigitalstudiodevelopment-cloud.github.io/H/perjalanan.html</loc>
+        <lastmod>2026-12-29</lastmod>
+        <priority>0.7</priority>
+    </url>
+
 </urlset>
